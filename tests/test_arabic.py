@@ -1448,7 +1448,7 @@ def test_arabizi_holiday_and_wish_phrases(src, expected):
     ("@kol sana", "@kol سنة"),
     ("#ramadan_kareem", "#ramadan_kareem"),
     ("mail kol@x.com sana", "ميل kol@x.com سنة"),
-    ("xramadan kareem", "كسرمدن كريم"),
+    ("xramadan kareem", "خرمدن كريم"),
     ("ramadan kareemo", "رمضان كريمو"),
     # Punctuation after a phrase is a word boundary, so the phrase still converts.
     ("ramadan kareem!", "رمضان كريم!"),
@@ -1603,7 +1603,8 @@ def test_arabizi_lexicon_batch_31(src, exp):
 def test_arabizi_lexicon_batch_34(src, exp):
     """Six everyday place and object words whose 2, 3, or doubled letters need lexicon entries (issue #409)."""
     assert arabizi_to_arabic(src) == exp
-
+def test_arabizi_x_maps_to_one_arabic_letter():
+    assert arabizi_to_arabic("x") == "خ"
 @pytest.mark.parametrize("src, exp", [
     ("2al", "قال"),
     ("2asr", "قصر"),
