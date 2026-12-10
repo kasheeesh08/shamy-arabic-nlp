@@ -239,6 +239,7 @@ LEXICON = {
     # Arabic spellings given in the issue (صحيح, ساعات, شوكولاتة, مخ, كوباية). The letter
     # rules mis-spell the doubled vowels and the final -a of these words, and the ee of sa7eeh.
     "sa7eeh": "صحيح", "sa3at": "ساعات", "shokolata": "شوكولاتة", "mo5": "مخ",
+    "xalas": "خلاص", "mux": "مخ",
     "kobbaya": "كوباية",
     # Issue #402 (Lexicon batch 9): Egyptian place names and "streets". Source: the standard
     # Arabic spellings given in the issue (أسوان Aswan, أسيوط Asyut, طنطا Tanta,

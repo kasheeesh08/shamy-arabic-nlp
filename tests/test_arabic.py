@@ -1425,6 +1425,16 @@ def test_arabizi_lexicon_batch_3(word, expected):
 
 
 @pytest.mark.parametrize("src,expected", [
+    ("xalas", "خلاص"),
+    ("xayr", "خير"),
+    ("xams", "خمس"),
+    ("mux", "مخ"),
+])
+def test_arabizi_x_transliteration(src, expected):
+    assert arabizi_to_arabic(src) == expected
+
+
+@pytest.mark.parametrize("src,expected", [
     ("kol sana w enta tayeb", "كل سنة و انت طيب"),
     ("ramadan kareem", "رمضان كريم"),
     ("7amdellah 3ala el salama", "حمدلله على السلامة"),
@@ -1437,6 +1447,8 @@ def test_arabizi_lexicon_batch_3(word, expected):
     ("3eed sa3eed", "عيد سعيد"),
     ("mabrouk", "مبروك"),
 ])
+
+
 def test_arabizi_holiday_and_wish_phrases(src, expected):
     assert arabizi_to_arabic(src) == expected
 
